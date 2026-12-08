@@ -1,0 +1,20 @@
+{
+  "name": "anymessage",
+  "package": "anymessage",
+  "version": "1.0.0",
+  "title": "مكتبة anymessage للغة APL",
+  "description": "مكتبة anymessage للغة APL. كلمات عربية للغة APL تلف حزمة anymessage.",
+  "entry": "anymessage_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "anymessage"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "anymessage"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-anymessage"
+}
